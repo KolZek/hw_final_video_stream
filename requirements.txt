@@ -1,0 +1,12 @@
+numpy
+torch
+scikit-learn
+scipy
+matplotlib
+opencv-python-headless
+Pillow
+motmetrics
+pandas
+xmltodict
+
+imageio-ffmpeg
