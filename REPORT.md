@@ -15,9 +15,9 @@
   - basket_S4T1_post: доля движущихся пикселей от 1.00% до 1.88%, медианная скорость по маске от 26.9 до 87.6 пикселя в сек.
   - Иллюстрации:
 
-  ![basket_S1T1_pre.motion.jpg](outputs/video/basket_S1T1_pre.motion.jpg)
+  ![basket_S1T1_pre](outputs/video/basket_S1T1_pre.motion.png)
 
-  ![basket_S1T1_pre.motion.jpg](outputs/video/basket_S4T1_post.motion.jpg)
+  ![basket_S4T1_post](outputs/video/basket_S4T1_post.motion.png)
 
 ### Баланс исходов бросков
 Разделение выполнено строго по целым записям:
@@ -147,11 +147,11 @@ retrieval_top1 на evaluation составил 0.9189 (порог > 0.75). В �
 ### Итоговые видео
 - Траектория мяча и исходы бросков:
 
-[Траектория мяча и исходы бросков](outputs/videos/indoor_09.ball.mp4)
+- [Траектория мяча и исходы бросков](outputs/videos/indoor_09.ball.mp4)
 
 - Треки игроков:
 
-[Треки игроков](outputs/videos/basket_S6T2_post.prediction.mp4)
+- [Треки игроков](outputs/videos/basket_S6T2_post.prediction.mp4)
 
 ### Разбор трёх ошибок и сложных случаев
 
