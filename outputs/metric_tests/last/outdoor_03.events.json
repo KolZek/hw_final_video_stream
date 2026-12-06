@@ -1,0 +1,72 @@
+[
+  {
+    "candidate_time_s": 2.469133,
+    "time_s": 4.270933333333334,
+    "decision_index": 32,
+    "outcome": "made",
+    "made_probability": 0.6702361106872559
+  },
+  {
+    "candidate_time_s": 8.875533,
+    "time_s": 10.677333333333333,
+    "decision_index": 80,
+    "outcome": "made",
+    "made_probability": 0.9602072834968567
+  },
+  {
+    "candidate_time_s": 19.2192,
+    "time_s": 21.087733333333333,
+    "decision_index": 158,
+    "outcome": "made",
+    "made_probability": 0.744166374206543
+  },
+  {
+    "candidate_time_s": 36.4364,
+    "time_s": 38.30493333333333,
+    "decision_index": 287,
+    "outcome": "missed",
+    "made_probability": 0.06731542944908142
+  },
+  {
+    "candidate_time_s": 48.915533,
+    "time_s": 50.717333333333336,
+    "decision_index": 380,
+    "outcome": "missed",
+    "made_probability": 0.4280306398868561
+  },
+  {
+    "candidate_time_s": 55.321933,
+    "time_s": 57.123733333333334,
+    "decision_index": 428,
+    "outcome": "missed",
+    "made_probability": 0.4752635955810547
+  },
+  {
+    "candidate_time_s": 61.594867,
+    "time_s": 63.39666666666667,
+    "decision_index": 475,
+    "outcome": "made",
+    "made_probability": 0.5823825001716614
+  },
+  {
+    "candidate_time_s": 68.935533,
+    "time_s": 70.73733333333334,
+    "decision_index": 530,
+    "outcome": "missed",
+    "made_probability": 0.25655925273895264
+  },
+  {
+    "candidate_time_s": 78.2782,
+    "time_s": 80.08,
+    "decision_index": 600,
+    "outcome": "made",
+    "made_probability": 0.7856624722480774
+  },
+  {
+    "candidate_time_s": 84.751333,
+    "time_s": 86.61986666666667,
+    "decision_index": 649,
+    "outcome": "missed",
+    "made_probability": 0.4852358102798462
+  }
+]

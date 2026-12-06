@@ -1,0 +1,95 @@
+{
+  "training": {
+    "last": {
+      "best_epoch": 60,
+      "weight_delta_l2": 3.1711106300354004,
+      "measured_seconds": 1.0814875149999352
+    },
+    "mean": {
+      "best_epoch": 97,
+      "weight_delta_l2": 7.00776481628418,
+      "measured_seconds": 0.2696234639997783
+    },
+    "gru": {
+      "best_epoch": 29,
+      "weight_delta_l2": 4.643921375274658,
+      "measured_seconds": 0.6237965939999413
+    }
+  },
+  "thresholds": [
+    {
+      "metric": "outcome.gru.aggregate.event_f1",
+      "value": 0.9615384615384616,
+      "operator": ">=",
+      "threshold": 0.85,
+      "passed": true
+    },
+    {
+      "metric": "outcome.gru.aggregate.end_to_end_accuracy",
+      "value": 0.9545454545454546,
+      "operator": ">=",
+      "threshold": 0.65,
+      "passed": true
+    },
+    {
+      "metric": "outcome.gru.aggregate.resolved_coverage",
+      "value": 0.9545454545454546,
+      "operator": ">=",
+      "threshold": 0.85,
+      "passed": true
+    },
+    {
+      "metric": "outcome.gru.aggregate.brier",
+      "value": 0.00011613097409386845,
+      "operator": "<=",
+      "threshold": 0.3,
+      "passed": true
+    },
+    {
+      "metric": "outcome.gru.aggregate.macro_f1",
+      "value": 1.0,
+      "operator": ">=",
+      "threshold": 0.6,
+      "passed": true
+    },
+    {
+      "metric": "people.aggregate.idf1",
+      "value": 0.40398218496201205,
+      "operator": ">=",
+      "threshold": 0.35,
+      "passed": true
+    },
+    {
+      "metric": "people.aggregate.recall",
+      "value": 0.8470588235294118,
+      "operator": ">=",
+      "threshold": 0.75,
+      "passed": true
+    },
+    {
+      "metric": "people.aggregate.retrieval_top1",
+      "value": 0.918918918918919,
+      "operator": ">=",
+      "threshold": 0.75,
+      "passed": true
+    }
+  ],
+  "videos": [
+    {
+      "path": "outputs/videos/indoor_09.ball.mp4",
+      "frames": 871,
+      "fps": 7.492507492507669
+    },
+    {
+      "path": "outputs/videos/basket_S6T2_post.prediction.mp4",
+      "frames": 150,
+      "fps": 9.99,
+      "mode": "prediction"
+    }
+  ],
+  "video_exercise": {
+    "clips": 2,
+    "pairs_per_clip": 29,
+    "output": "outputs/video"
+  }
+}

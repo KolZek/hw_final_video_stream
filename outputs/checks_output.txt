@@ -1,0 +1,47 @@
+test_ball_data_and_split (tests.test_environment.EnvironmentTests.test_ball_data_and_split) ... ok
+test_people_data_video_and_dependencies (tests.test_environment.EnvironmentTests.test_people_data_video_and_dependencies) ... ok
+test_backdated_decision_rejected (tests.test_infrastructure.InfrastructureTests.test_backdated_decision_rejected) ... ok
+test_duplicate_events_count_as_false_positive (tests.test_infrastructure.InfrastructureTests.test_duplicate_events_count_as_false_positive) ... ok
+test_missing_nan_and_empty_metrics_fail (tests.test_infrastructure.InfrastructureTests.test_missing_nan_and_empty_metrics_fail) ... ok
+test_queue_has_no_future_input (tests.test_infrastructure.InfrastructureTests.test_queue_has_no_future_input) ... ok
+test_unknown_at_end_is_not_removed (tests.test_infrastructure.InfrastructureTests.test_unknown_at_end_is_not_removed) ... ok
+test_archive_cannot_write_code_or_escape_project (tests.test_data_setup.DataSetupTests.test_archive_cannot_write_code_or_escape_project) ... ok
+test_install_preserves_student_code (tests.test_data_setup.DataSetupTests.test_install_preserves_student_code) ... ok
+test_public_yandex_link_is_resolved_before_download (tests.test_data_setup.DataSetupTests.test_public_yandex_link_is_resolved_before_download) ... ok
+test_wrong_checksum_writes_nothing (tests.test_data_setup.DataSetupTests.test_wrong_checksum_writes_nothing) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.234s
+
+OK
+test_ball_missing_frames_and_prefix (tests.test_contracts.StudentContractTests.test_ball_missing_frames_and_prefix) ... ok
+test_candidates_observed_time_and_causality (tests.test_contracts.StudentContractTests.test_candidates_observed_time_and_causality) ... ok
+test_cosine_invalid_and_empty (tests.test_contracts.StudentContractTests.test_cosine_invalid_and_empty) ... ok
+test_cosine_values_and_normalization (tests.test_contracts.StudentContractTests.test_cosine_values_and_normalization) ... ok
+test_model_shapes_and_gradients (tests.test_contracts.StudentContractTests.test_model_shapes_and_gradients) ... ok
+test_people_complete_timeline_and_prefix (tests.test_contracts.StudentContractTests.test_people_complete_timeline_and_prefix) ... ok
+test_people_empty_observations (tests.test_contracts.StudentContractTests.test_people_empty_observations) ... ok
+test_retrieval_unknown_tie_and_empty (tests.test_contracts.StudentContractTests.test_retrieval_unknown_tie_and_empty) ... ok
+test_temporal_model_uses_history (tests.test_contracts.StudentContractTests.test_temporal_model_uses_history) ... ok
+test_training_changes_weights (tests.test_contracts.StudentContractTests.test_training_changes_weights) ... ok
+test_training_windows_labels_and_endpoints (tests.test_contracts.StudentContractTests.test_training_windows_labels_and_endpoints) ... ok
+test_flow_detects_translation (tests.test_practice.PracticeTests.test_flow_detects_translation) ... ok
+test_heatmap_clips_image_boundary (tests.test_practice.PracticeTests.test_heatmap_clips_image_boundary) ... ok
+test_iou_tracker_assigns_detections_once_and_handles_empty (tests.test_practice.PracticeTests.test_iou_tracker_assigns_detections_once_and_handles_empty) ... ok
+test_iou_tracker_expires_tracks_and_preserves_prefix (tests.test_practice.PracticeTests.test_iou_tracker_expires_tracks_and_preserves_prefix) ... ok
+test_motion_mask_removes_small_components (tests.test_practice.PracticeTests.test_motion_mask_removes_small_components) ... ok
+test_motion_summary_uses_mask_and_time (tests.test_practice.PracticeTests.test_motion_summary_uses_mask_and_time) ... ok
+test_statistics_does_not_bridge_missing_observation (tests.test_practice.PracticeTests.test_statistics_does_not_bridge_missing_observation) ... ok
+test_video_keeps_original_time_and_limits_frames (tests.test_practice.PracticeTests.test_video_keeps_original_time_and_limits_frames) ... ok
+test_video_rejects_invalid_inputs (tests.test_practice.PracticeTests.test_video_rejects_invalid_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.915s
+
+OK
+test_published_thresholds (tests.test_metrics.PublicMetricTests.test_published_thresholds) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 9.866s
+
+OK

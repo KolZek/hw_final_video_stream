@@ -1,0 +1,58 @@
+[
+  {
+    "metric": "outcome.gru.aggregate.event_f1",
+    "value": 0.9615384615384616,
+    "operator": ">=",
+    "threshold": 0.85,
+    "passed": true
+  },
+  {
+    "metric": "outcome.gru.aggregate.end_to_end_accuracy",
+    "value": 0.9545454545454546,
+    "operator": ">=",
+    "threshold": 0.65,
+    "passed": true
+  },
+  {
+    "metric": "outcome.gru.aggregate.resolved_coverage",
+    "value": 0.9545454545454546,
+    "operator": ">=",
+    "threshold": 0.85,
+    "passed": true
+  },
+  {
+    "metric": "outcome.gru.aggregate.brier",
+    "value": 0.00011613097409386845,
+    "operator": "<=",
+    "threshold": 0.3,
+    "passed": true
+  },
+  {
+    "metric": "outcome.gru.aggregate.macro_f1",
+    "value": 1.0,
+    "operator": ">=",
+    "threshold": 0.6,
+    "passed": true
+  },
+  {
+    "metric": "people.aggregate.idf1",
+    "value": 0.40398218496201205,
+    "operator": ">=",
+    "threshold": 0.35,
+    "passed": true
+  },
+  {
+    "metric": "people.aggregate.recall",
+    "value": 0.8470588235294118,
+    "operator": ">=",
+    "threshold": 0.75,
+    "passed": true
+  },
+  {
+    "metric": "people.aggregate.retrieval_top1",
+    "value": 0.918918918918919,
+    "operator": ">=",
+    "threshold": 0.75,
+    "passed": true
+  }
+]
